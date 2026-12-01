@@ -1,0 +1,12 @@
+[package]
+name = "mcp-wire"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency JSON-RPC / MCP stdio transport proxy with framing validation, payload guards, and token-bucket rate limiting."
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
